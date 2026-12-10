@@ -4,4 +4,5 @@ const text = "Paper jam in tray 2, five minutes before deadline. There is no tra
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text);
-// final line chosen after 3 iterations against the judge brief
+// excuse written once to entry.txt, tray 2 remains fictional
+// printer logic: invented tray, invented jam, real deadline
